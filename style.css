@@ -1,0 +1,112 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', 
+                 Tahoma, 
+                 Geneva, 
+                 Verdana, 
+                 sans-serif;
+
+}
+body {
+    background-color: #122118;
+}
+.app {
+    text-align: center;
+    margin-top: 50px;
+    max-width: 600px;
+    margin: 100px auto 0;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.app h1 {
+    color: #333;
+    margin-bottom: 20px;
+}
+hr {
+    margin: 20px 0;
+}
+.quiz{
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.quiz h2 {
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+.btn {
+    font-weight: 500;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+    width: 100%;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    transition: background-color 0.3s ease;
+    text-align: left;
+    cursor: pointer;
+}
+.btn:hover:not([disabled]) {
+    background-color: #ddd;
+}
+.btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+.nav-btn {
+    display: flex;
+    justify-content: space-between;
+    border: none;
+    padding: 10px 20px;
+}
+.btn-nav{
+    background-color: #53be71;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+}
+.btn-nav:hover {
+    background-color: #3e8e41;
+}
+/* .btn.correct {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+}
+.btn.wrong {
+    background-color: #f44336;
+    color: white;
+    border: none;
+}
+.score-container {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.restart-btn {
+    background-color: #008CBA;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+.restart-btn:hover {
+    background-color: #005f73;
+} */
+.correct{
+    color: green;
+}
+.incorrect{
+    color: red;
+}
